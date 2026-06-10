@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@theme {
+  --breakpoint-*: initial;             /* reset */
+  --breakpoint-tablet: 40rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-desktop: 80rem;
+}
+
+@layer base {
+  :root {
+    /* #230359 — primary brand */
+    --background: 0 0% 100%;
+    --foreground: 262 35% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 262 35% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 262 35% 11%;
+
+   --primary: 229 41% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 262 12% 96%;
+    --secondary-foreground: 262 35% 11%;
+
+    --muted: 262 10% 96%;
+    --muted-foreground: 262 8% 40%;
+
+   --accent: 229 41% 29%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 262 12% 90%;
+    --input: 262 10% 96%;
+  --ring: 229 41% 29%;
+
+    --radius: 0.875rem;
+    
+    --gradient-orange: linear-gradient(135deg, hsl(28 89% 65%), hsl(32 85% 72%));
+    --gradient-orange-soft: linear-gradient(180deg, hsl(32 100% 96%), hsl(0 0% 100%));
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+  --sidebar-primary: 229 41% 29%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 262 12% 95%;
+
+    --sidebar-accent-foreground: 262 35% 11%;
+
+    --sidebar-border: 262 12% 90%;
+
+    --sidebar-ring: 262 94% 18%;
+
+    
+    --breakpoint-tablet: 40rem;
+    --breakpoint-laptop: 64rem;
+    --breakpoint-desktop: 80rem;
+  }
+
+  .dark {
+    --background: 262 30% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 262 25% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 262 25% 10%;
+    --popover-foreground: 0 0% 98%;
+
+  --primary: 229 41% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 262 20% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 262 18% 15%;
+    --muted-foreground: 262 10% 65%;
+
+   --accent: 229 41% 29%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 262 15% 20%;
+    --input: 262 15% 20%;
+   --ring: 229 41% 29%;
+    --sidebar-background: 262 28% 8%;
+    --sidebar-foreground: 0 0% 95%;
+   --sidebar-primary: 229 41% 29%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 262 22% 14%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 262 18% 18%;
+    --sidebar-ring: 262 70% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Red Hat Display', sans-serif;
+  }
+}
+
+/* mobile */
+@media (max-width:480px) {
+  button.hero{
+    font-size: 1.4rem;
+    line-height: 1.5rem;
+    width: 100% !important;
+    max-width: none;
+  }
+}
+
+/* desktop */
+@media (min-width:480px) {
+  button.hero{
+    font-size: 1.4rem;
+    line-height: 1.5rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+.font-bolder{
+  font-weight: 800;
+}
+
+button[role="combobox"],
+input {
+  border: solid 2px hsl(var(--border)) !important;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button[role="combobox"]:focus-visible,
+input:focus-visible {
+  border-color: hsl(var(--primary) / 0.55) !important;
+  box-shadow: 0 0 0 3px hsl(var(--ring) / 0.22);
+}
+
+hr {
+  border-color: hsl(var(--border));
+}
+
+.text-xxs{
+      font-size: 0.65rem;
+}
+
+.summary-icon{
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* Gradient-only product tiles (no bundled artwork — used by legacy marketing pages) */
+.card-bg.tirzepatide,
+.card-bg.semaglutide {
+  background: linear-gradient(
+    167deg,
+    #fff 32.21%,
+    rgba(255, 255, 255, 0.55) 47.26%,
+    rgba(255, 255, 255, 0.33) 67.73%,
+    rgba(43, 49, 104, 0.14) 109.28%
+  );
+}
+
+.card-bg {
+  cursor: pointer;
+  height: 330px;
+}
+
+.toggle {
+  background: linear-gradient(90deg, #C8AD68 0%, #1E2452 100%);
+}
+
+/* Checkout plan cards (code_designe parity) */
+.toggle-selected {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--primary) / 0.82) 100%
+  );
+}
+
+.best-price-label {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--primary) / 0.88) 100%
+  );
+}
+
+@keyframes shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.animate-shine {
+  animation: shine 3.5s infinite linear;
+}

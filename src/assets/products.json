@@ -1,0 +1,287 @@
+{
+  "tirzepatide": {
+    "name": "Tirzepatide",
+    "description": "Pharmacy-compounded GLP-1",
+    "plans": {
+      "6-month": {
+        "price": "$1,349.00",
+        "priceMonth": "$224.83",
+        "promo": "",
+        "amountSaved": "* $107 a month savings!",
+        "amountSavedDescription": "You will save $107 a month for paying 6 months up front ($645 Total Savings) vs. our monthly installment plan.",
+        "percentageSaved": "Save up to 32%",
+        "percentageSavedDescription": "You will save big by paying for our 6 month program up front.",
+        "planDuration": "Half yearly",
+        "badge": "Best Price",
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months",
+	"totalSavings": "$645" 
+      },
+      "12-month": {
+        "price": "",
+        "priceMonth": "",
+        "promo": "",
+        "amountSaved": "* Best per-month rate when you commit for a full year",
+        "amountSavedDescription": "Savings compare 12 monthly catalog payments to one 12-month prepaid program at current API prices.",
+        "percentageSaved": "Annual program",
+        "percentageSavedDescription": "Billed once for 12 months of care per your clinician-approved schedule.",
+        "planDuration": "12 month",
+        "badge": "Ultimate savings",
+        "shippingInterval": "Scheduled shipments across your 12-month treatment plan.",
+        "billingInterval": "Billed every 12 months",
+        "totalSavings": ""
+      },
+      "3-month": {
+        "price": "$749.00",
+        "priceMonth": "$249.67",
+        "promo": "",
+        "amountSaved": "* $66 a month savings!",
+        "amountSavedDescription": "You will save $66 a month for paying 3 months up front ($198 Total Savings) vs. our monthly installment plan.",
+        "percentageSaved": "Save up to 20%",
+        "percentageSavedDescription": "You will save big by paying for our 3 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months",
+	"totalSavings": "$198" 
+      },
+      "monthly": {
+        "price": "$349.00",
+        "promo": "",
+        "afterpromo": "$349.00 thereafter",
+        "amountSaved": "",
+        "amountSavedDescription": "",
+        "percentageSaved": "Monthly Supply Program",
+        "percentageSavedDescription": "You'll receive a monthly supply of medication, billed monthly.",
+        "planDuration": "Monthly",
+        "badge": "Great Price",
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      }
+    }
+  },
+  "sermorelin": {
+    "name": "Sermorelin",
+    "description": "Growth Hormone Stimulation Peptides",
+    "plans": {
+      "monthly": {
+        "price": "$195.00",
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "price": "$525.00",
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "price": "$930.00",
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "b12": {
+    "name": "B12",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "metformin": {
+    "name": "Metformin",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "glutathione": {
+    "name": "Glutathione",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "sirolimus": {
+    "name": "Sirolimus",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "nad-nasal": {
+    "name": "NAD Nasal",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "nad-injection": {
+    "name": "NAD Injection",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "pt-141": {
+    "name": "PT-141",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "ldn": {
+    "name": "LDN",
+    "description": "Anti-aging therapy",
+    "plans": {
+      "monthly": {
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      },
+      "3-month": {
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months"
+      },
+      "6-month": {
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months"
+      }
+    }
+  },
+  "semaglutide": {
+    "name": "Semaglutide",
+    "description": "Pharmacy-compounded GLP-1",
+    "plans": {
+      "6-month": {
+        "price": "$899.00",
+        "priceMonth": "$149.83",
+        "amountSaved": "* $90 a month savings!",
+        "amountSavedDescription": "You will save $90 a month for paying 6 months up front ($545 Total Savings) vs. our monthly installment plan",
+        "percentageSaved": "Save up to 37%",
+        "percentageSavedDescription": "You will save big by paying for our 6 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months",
+	"totalSavings": "$545" 
+      },
+      "12-month": {
+        "price": "",
+        "priceMonth": "",
+        "promo": "",
+        "amountSaved": "* Best per-month rate when you commit for a full year",
+        "amountSavedDescription": "Savings compare 12 monthly catalog payments to one 12-month prepaid program at current API prices.",
+        "percentageSaved": "Annual program",
+        "percentageSavedDescription": "Billed once for 12 months of care per your clinician-approved schedule.",
+        "planDuration": "12 month",
+        "badge": "Ultimate savings",
+        "shippingInterval": "Scheduled shipments across your 12-month treatment plan.",
+        "billingInterval": "Billed every 12 months",
+        "totalSavings": ""
+      },
+      "3-month": {
+        "price": "$499.00",
+        "priceMonth": "$166.33",
+        "amountSaved": "* $66 a month savings!",
+        "amountSavedDescription": "You will save $66 a month for paying 3 months up front ($198 Total Savings) vs. our monthly installment plan",
+        "percentageSaved": "Save up to 28%",
+        "percentageSavedDescription": "You will save big by paying for our 3 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months",
+	"totalSavings": "$198" 
+      },
+      "monthly": {
+        "price": "$249.00",
+        "promo": "",
+        "afterpromo": "$249.00 Thereafter",
+        "amountSaved": "",
+        "amountSavedDescription": "",
+        "percentageSaved": "Monthly Supply Program",
+        "percentageSavedDescription": "You'll receive a monthly supply of medication, billed monthly.",
+        "planDuration": "Monthly",
+        "badge": "Great Price",
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      }
+    }
+  }
+}
